@@ -1,0 +1,10 @@
+target/
+**/test_snapshots/
+.stellar/
+.soroban/
+*.key
+*.secret
+.env
+.env.*
+*.seed
+node_modules/
